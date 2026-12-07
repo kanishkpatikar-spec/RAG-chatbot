@@ -52,106 +52,106 @@ Axis Small Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio
 NAV by date, 3Y range
 Date
 NAV
-05 Dec 2023
-₹95.22
-25 Dec 2023
-₹96.28
-10 Jan 2024
-₹98.38
-31 Jan 2024
-₹101.20
-19 Feb 2024
-₹101.05
-06 Mar 2024
-₹98.84
-27 Mar 2024
+06 Dec 2023
+₹95.17
+26 Dec 2023
+₹96.65
+11 Jan 2024
+₹99.14
+01 Feb 2024
+₹101.32
+20 Feb 2024
+₹100.89
+10 Mar 2024
+₹97.94
+30 Mar 2024
 ₹98.14
-17 Apr 2024
-₹100.49
-06 May 2024
-₹101.71
-26 May 2024
-₹106.26
+18 Apr 2024
+₹100.36
+07 May 2024
+₹101.97
+27 May 2024
+₹105.35
 12 Jun 2024
 ₹111.68
-01 Jul 2024
-₹116.11
-21 Jul 2024
-₹115.07
+02 Jul 2024
+₹116.46
+22 Jul 2024
+₹115.06
 07 Aug 2024
 ₹114.75
-26 Aug 2024
-₹121.04
-11 Sep 2024
-₹123.30
+27 Aug 2024
+₹121.00
+12 Sep 2024
+₹124.10
 30 Sep 2024
 ₹126.49
-17 Oct 2024
-₹123.94
-06 Nov 2024
-₹121.57
+20 Oct 2024
+₹122.50
+07 Nov 2024
+₹120.35
 27 Nov 2024
 ₹120.88
-12 Dec 2024
-₹125.62
-01 Jan 2025
-₹124.42
+15 Dec 2024
+₹126.32
+02 Jan 2025
+₹124.49
 20 Jan 2025
 ₹115.58
-05 Feb 2025
-₹114.95
+06 Feb 2025
+₹114.85
 24 Feb 2025
 ₹105.10
 17 Mar 2025
 ₹106.70
-02 Apr 2025
-₹110.25
+03 Apr 2025
+₹107.30
 24 Apr 2025
 ₹112.83
 14 May 2025
 ₹116.97
-30 May 2025
-₹120.02
+01 Jun 2025
+₹120.39
 17 Jun 2025
 ₹121.80
-03 Jul 2025
-₹125.87
-22 Jul 2025
-₹126.13
+06 Jul 2025
+₹125.54
+23 Jul 2025
+₹125.69
 10 Aug 2025
 ₹120.38
-28 Aug 2025
+30 Aug 2025
 ₹119.62
-15 Sep 2025
-₹124.77
+16 Sep 2025
+₹125.48
 05 Oct 2025
 ₹122.83
-23 Oct 2025
-₹124.11
+26 Oct 2025
+₹124.88
 12 Nov 2025
 ₹124.59
 30 Nov 2025
 ₹123.19
-16 Dec 2025
-₹119.88
+17 Dec 2025
+₹119.86
 05 Jan 2026
 ₹122.64
 26 Jan 2026
 ₹114.24
-10 Feb 2026
-₹121.81
+11 Feb 2026
+₹120.96
 27 Feb 2026
 ₹118.52
 18 Mar 2026
 ₹111.09
-07 Apr 2026
-₹115.69
+08 Apr 2026
+₹115.44
 27 Apr 2026
 ₹122.67
 17 May 2026
 ₹122.25
-02 Jun 2026
-₹123.59
+03 Jun 2026
+₹124.48
 21 Jun 2026
 ₹130.37
 09 Jul 2026
@@ -970,11 +970,11 @@ The term
 Expense Ratio
 used for Axis Small Cap Fund Direct Growth or any other mutual fund is the annual
         charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of Axis Small Cap Fund Direct Growth is 0.69% as of 06 Dec 2026...
+The Expense Ratio of Axis Small Cap Fund Direct Growth is 0.69% as of 07 Dec 2026...
 What is the AUM of Axis Small Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of Axis Small Cap Fund Direct Growth is ₹29,231.15Cr as of 06 Dec 2026.
+of Axis Small Cap Fund Direct Growth is ₹29,231.15Cr as of 07 Dec 2026.
 How to Redeem Axis Small Cap Fund Direct Growth?
 If you want to sell your Axis Small Cap Fund Direct Growth holdings, go to your holding on the app or
         web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
