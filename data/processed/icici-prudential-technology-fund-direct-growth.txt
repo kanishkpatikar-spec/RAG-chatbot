@@ -1,6 +1,6 @@
 ICICI Prudential Technology Direct Plan Growth - NAV, Mutual Fund Performance & Portfolio
 +
-7
+6
 0
 1
 2
@@ -12,7 +12,7 @@ ICICI Prudential Technology Direct Plan Growth - NAV, Mutual Fund Performance & 
 8
 9
 .
-1
+9
 0
 1
 2
@@ -23,7 +23,7 @@ ICICI Prudential Technology Direct Plan Growth - NAV, Mutual Fund Performance & 
 7
 8
 9
-8
+3
 0
 1
 2
@@ -36,145 +36,145 @@ ICICI Prudential Technology Direct Plan Growth - NAV, Mutual Fund Performance & 
 9
 %
 3Y annualised
-+0.18%
++1.15%
 1D
 NAV by date, 3Y range
 Date
 NAV
 10 Dec 2023
 ₹177.80
-27 Dec 2023
-₹187.78
+28 Dec 2023
+₹186.85
 15 Jan 2024
 ₹193.88
-04 Feb 2024
-₹196.32
+05 Feb 2024
+₹201.10
 21 Feb 2024
 ₹199.36
-11 Mar 2024
-₹196.04
+12 Mar 2024
+₹192.92
 31 Mar 2024
 ₹190.05
-18 Apr 2024
-₹184.53
+21 Apr 2024
+₹185.58
 08 May 2024
 ₹183.84
-27 May 2024
-₹188.50
+28 May 2024
+₹187.23
 13 Jun 2024
 ₹194.85
-02 Jul 2024
-₹207.18
+03 Jul 2024
+₹209.21
 22 Jul 2024
 ₹219.76
-07 Aug 2024
-₹214.71
+08 Aug 2024
+₹217.53
 27 Aug 2024
 ₹234.14
-12 Sep 2024
-₹239.46
+15 Sep 2024
+₹239.51
 02 Oct 2024
 ₹233.17
-20 Oct 2024
-₹232.10
+21 Oct 2024
+₹229.34
 07 Nov 2024
 ₹230.64
-27 Nov 2024
-₹234.62
+28 Nov 2024
+₹236.37
 16 Dec 2024
 ₹247.81
-02 Jan 2025
-₹239.16
+05 Jan 2025
+₹237.42
 21 Jan 2025
 ₹231.76
-06 Feb 2025
-₹235.56
+09 Feb 2025
+₹233.25
 26 Feb 2025
 ₹215.23
-17 Mar 2025
-₹204.49
+18 Mar 2025
+₹203.97
 03 Apr 2025
 ₹195.27
-24 Apr 2025
-₹205.77
+27 Apr 2025
+₹205.87
 14 May 2025
 ₹220.70
-01 Jun 2025
-₹218.04
+02 Jun 2025
+₹217.08
 18 Jun 2025
 ₹224.08
-06 Jul 2025
-₹229.27
+07 Jul 2025
+₹230.15
 23 Jul 2025
 ₹221.87
-10 Aug 2025
-₹212.41
+11 Aug 2025
+₹213.15
 31 Aug 2025
 ₹220.13
-16 Sep 2025
-₹224.71
+17 Sep 2025
+₹226.34
 06 Oct 2025
 ₹217.45
-26 Oct 2025
-₹226.26
+27 Oct 2025
+₹225.57
 13 Nov 2025
 ₹225.27
-01 Dec 2025
-₹231.05
+02 Dec 2025
+₹232.13
 18 Dec 2025
 ₹236.51
-06 Jan 2026
-₹236.14
+07 Jan 2026
+₹232.75
 27 Jan 2026
 ₹230.07
-12 Feb 2026
-₹207.34
+15 Feb 2026
+₹206.64
 04 Mar 2026
 ₹190.72
-22 Mar 2026
-₹181.27
+23 Mar 2026
+₹183.91
 12 Apr 2026
 ₹191.65
-29 Apr 2026
-₹189.97
+03 May 2026
+₹188.98
 19 May 2026
 ₹190.81
-07 Jun 2026
-₹189.05
+08 Jun 2026
+₹189.26
 24 Jun 2026
 ₹184.64
-13 Jul 2026
-₹194.82
+14 Jul 2026
+₹194.56
 30 Jul 2026
 ₹204.28
-17 Aug 2026
-₹203.82
+18 Aug 2026
+₹204.51
 03 Sep 2026
 ₹204.94
-22 Sep 2026
-₹197.61
+23 Sep 2026
+₹194.12
 12 Oct 2026
 ₹199.48
-29 Oct 2026
-₹205.84
+01 Nov 2026
+₹206.99
 18 Nov 2026
 ₹205.70
-07 Dec 2026
-₹216.47
+08 Dec 2026
+₹218.95
 1M
 6M
 1Y
 3Y
 5Y
 All
-NAV: 08 Dec '26
-₹216.47
+NAV: 09 Dec '26
+₹218.95
 Min. for SIP
 ₹100
 Fund size (AUM)
-₹13,154.25 Cr
+₹13,316.03 Cr
 Expense ratio
-1.24%
+1.23%
 Rating
 3
 Return calculator
@@ -184,89 +184,81 @@ Monthly investment
 ₹100
 1 year
 ₹1,200
-₹1,286
-+7.17%
+₹1,288
++7.33%
 3 years
 ₹3,600
-₹3,725
-+3.47%
+₹3,731
++3.64%
 5 years
 ₹6,000
-₹7,080
-+18.00%
+₹7,090
++18.17%
 10 years
 ₹12,000
-₹27,881
-+132.34%
-Holdings (79)
+₹27,911
++132.59%
+Holdings (80)
 Bharti Airtel Ltd
 Technology
 Equity
-14.08%
+14.65%
 Infosys Ltd
 Technology
 Equity
-7.82%
+7.72%
 Tech Mahindra Ltd
 Technology
 Equity
-6.48%
+6.30%
 Mphasis Ltd
 Technology
 Equity
-4.11%
-Coforge Ltd
-Technology
-Equity
-3.75%
-Cognizant Technology Solutions Corp Forgn. Eq (CTSH)
-Technology
-Foreign - Equity
-3.64%
+4.03%
 Sagility India Ltd.
 Industrials
 Equity
-3.51%
-HCL Technologies Ltd
+3.77%
+Cognizant Technology Solutions Corp Forgn. Eq (CTSH)
 Technology
-Equity
-3.07%
-LTIMindtree Ltd
-Technology
-Equity
-3.05%
-Repo
-Unspecified
-Repo
-2.84%
-Bharti Hexacom Ltd.
-Technology
-Equity
-2.75%
-Persistent Systems Ltd
-Technology
-Equity
-2.69%
-Zomato Ltd
-Technology
-Equity
-2.55%
-Wipro Ltd
-Technology
-Equity
-2.47%
+Foreign - Equity
+3.40%
 Tata Consultancy Services Ltd
 Technology
 Equity
-1.88%
+3.23%
+LTIMindtree Ltd
+Technology
+Equity
+3.12%
+HCL Technologies Ltd
+Technology
+Equity
+3.05%
+Zomato Ltd
+Technology
+Equity
+2.80%
+Coforge Ltd
+Technology
+Equity
+2.79%
+Bharti Hexacom Ltd.
+Technology
+Equity
+2.58%
+Persistent Systems Ltd
+Technology
+Equity
+2.04%
 Info Edge (India) Ltd
 Technology
 Equity
-1.80%
+1.81%
 Cyient Ltd
 Technology
 Equity
-1.63%
+1.72%
 Swiggy Ltd.
 Technology
 Equity
@@ -274,178 +266,194 @@ Equity
 HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RS.2/-
 Technology
 Equity
-1.41%
+1.33%
 RateGain Travel Technologies Ltd
 Technology
 Equity
-1.16%
+1.26%
 Hindustan Aeronautics Ltd
 Industrials
 Equity
-1.10%
+1.18%
+WeWork India Management Ltd.
+Industrials
+Equity
+1.13%
+Indiamart Intermesh Ltd
+Industrials
+Equity
+1.12%
+Repo
+Unspecified
+Repo
+1.11%
 Mastek Ltd
+Technology
+Equity
+1.10%
+L&T Technology Services Ltd
 Technology
 Equity
 1.09%
 KPIT Technologies Ltd
 Technology
 Equity
-1.08%
-L&T Technology Services Ltd
+1.07%
+Wipro Ltd
 Technology
 Equity
 1.07%
-Indiamart Intermesh Ltd
-Industrials
+Multi Commodity Exchange Of India Ltd
+Financial
 Equity
-1.06%
-Accenture PLC Forgn. Eq (ACN)
-Technology
-Foreign - Equity
-1.03%
-WeWork India Management Ltd.
-Industrials
-Equity
-1.03%
+1.05%
 Amagi Media Labs Ltd.
 Technology
 Equity
-0.94%
-C.E. Info Systems Ltd
-Technology
-Equity
-0.93%
+1.00%
 Computer Age Management Services Ltd
 Financial
 Equity
-0.89%
-Adobe Systems Inc. (USA) Forgn. Eq (ADBE)
+0.99%
+C.E. Info Systems Ltd
+Technology
+Equity
+0.95%
+Accenture PLC Forgn. Eq (ACN)
 Technology
 Foreign - Equity
+0.92%
+PB Fintech Ltd
+Financial
+Equity
+0.91%
+Angel One Ltd
+Financial
+Equity
+0.88%
+BSE Ltd
+Financial
+Equity
 0.87%
 Netweb Technologies India Ltd.
 Technology
 Equity
 0.86%
-Multi Commodity Exchange Of India Ltd
-Financial
-Equity
-0.82%
-PB Fintech Ltd
-Financial
-Equity
-0.80%
 Physicswallah Ltd.
 Consumer Staples
 Equity
-0.79%
-Zensar Technologies Ltd
-Technology
-Equity
-0.77%
-BSE Ltd
-Financial
-Equity
-0.76%
-Angel One Ltd
-Financial
-Equity
-0.76%
-Cash Margin
-Unspecified
-Cash Margin
-0.74%
-Indegene Ltd.
-Healthcare
-Equity
-0.70%
+0.83%
 eClerx Services Ltd
 Technology
 Equity
-0.66%
+0.82%
+Indegene Ltd.
+Healthcare
+Equity
+0.79%
+Adobe Systems Inc. (USA) Forgn. Eq (ADBE)
+Technology
+Foreign - Equity
+0.75%
+Zensar Technologies Ltd
+Technology
+Equity
+0.74%
+National Stock Exchange Of India Ltd Equity
+Financial
+Equity
+0.73%
 Tata Technologies Ltd
 Technology
 Equity
-0.66%
-Zinka Logistics Solutions Ltd.
-Industrials
-Equity
-0.64%
+0.71%
 Sonata Software Ltd
-Technology
-Equity
-0.62%
-Birlasoft Ltd
 Technology
 Equity
 0.62%
 Brainbees Solutions Ltd.
 Consumer Discretionary
 Equity
-0.59%
-Inventurus Knowledge Solutions Ltd.
-Industrials
-Equity
-0.57%
+0.62%
 Delhivery Ltd
 Industrials
 Equity
-0.51%
-Fusion CX Ltd.
+0.60%
+Zinka Logistics Solutions Ltd.
 Industrials
 Equity
-0.47%
-Firstsource Solutions Ltd
+0.57%
+Birlasoft Ltd
+Technology
+Equity
+0.56%
+Inventurus Knowledge Solutions Ltd.
 Industrials
 Equity
-0.44%
+0.53%
 Zetwerk Manufacturing Businesses Ltd.
 Industrials
 Equity
-0.42%
+0.50%
+Fusion CX Ltd.
+Industrials
+Equity
+0.45%
 Amazon. com Inc. (USA) Forgn. Eq (AMZN)
 Consumer Discretionary
 Foreign - Equity
-0.41%
-Tata Communications Ltd
-Technology
+0.42%
+Firstsource Solutions Ltd
+Industrials
 Equity
-0.38%
+0.41%
 Fractal Analytics Ltd.
 Technology
 Equity
-0.38%
+0.40%
 One 97 Communications Ltd
 Industrials
 Equity
-0.36%
-Pine Labs Ltd.
+0.40%
+Tata Communications Ltd
 Technology
 Equity
-0.30%
+0.39%
+Cash Margin
+Unspecified
+Cash Margin
+0.36%
 Affle (India) Ltd
 Industrials
 Equity
-0.28%
+0.34%
 Yatra Online Ltd.
 Consumer Discretionary
+Equity
+0.33%
+Pine Labs Ltd.
+Technology
+Equity
+0.29%
+EPAM Systems Inc (EPAM)
+Technology
+Foreign - Equity
+0.28%
+Tata Elxsi Ltd
+Technology
 Equity
 0.27%
 TBO Tek Ltd.
 Consumer Discretionary
 Equity
-0.27%
-Tata Elxsi Ltd
-Technology
-Equity
 0.26%
-EPAM Systems Inc (EPAM)
-Technology
-Foreign - Equity
-0.25%
 Axiscades Technologies Ltd
-Industrials
+Technology
 Equity
+0.24%
+91 DAY T-BILL 28.01.27
+Financial
+Treasury Bills
 0.23%
 Capillary Technologies India Ltd.
 Technology
@@ -458,11 +466,11 @@ Equity
 TeamLease Services Ltd
 Industrials
 Equity
-0.16%
+0.15%
 PVR Ltd
 Consumer Discretionary
 Equity
-0.13%
+0.14%
 91 Days Tbill (MD 31/12/2026)
 Financial
 Treasury Bills
@@ -470,19 +478,19 @@ Treasury Bills
 Intellect Design Arena Ltd
 Technology
 Equity
-0.07%
+0.08%
+INOX INDIA LIMITED EQ
+Energy & Utilities
+Equity
+0.06%
+Shadowfax Technologies Ltd.
+Industrials
+Equity
+0.05%
 Route Mobile Ltd
 Technology
 Equity
 0.05%
-INOX INDIA LIMITED EQ
-Energy & Utilities
-Equity
-0.05%
-Shadowfax Technologies Ltd.
-Industrials
-Equity
-0.04%
 Updater Services Ltd.
 Industrials
 Equity
@@ -503,18 +511,14 @@ Treasury Bills
 Financial
 Treasury Bills
 0.02%
-91 DAY T-BILL 28.01.27
-Financial
-Treasury Bills
-0.01%
 Tracxn Technologies Ltd
-Industrials
+Technology
 Equity
 0.01%
 Net Payables
 Unspecified
 Net Payables
--1.11%
+-0.09%
 See All
 Min. for 1st investment
 ₹5,000
@@ -531,9 +535,9 @@ Returns and rankings
 Annualised returns
 Absolute returns
 Fund returns
-+7.2%
-+4.6%
-+18.6%
++6.9%
++4.2%
++18.4%
 +18.9%
 Category average (Equity Sectoral)
 +6.8%
@@ -633,7 +637,7 @@ ICICI Prudential Technology Direct Plan Growth
 ICICI Prudential Innovation Fund Direct Growth
 About ICICI Prudential Technology Direct Plan Growth
 ICICI Prudential Technology Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Technology Direct Plan Growth fund. The fund currently
-ICICI Prudential Technology Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Technology Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 08 Dec 2026 is ₹216.47.
+ICICI Prudential Technology Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Technology Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 09 Dec 2026 is ₹218.95.
 The ICICI Prudential Technology Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹5,000. Exit load of 1% if redeemed within 15 days
 ...Read more
 Investment Objective
@@ -675,10 +679,10 @@ Name
 ICICI Prudential Technology Direct Plan IDCW
 Recently viewed
 HDFC Small Cap Fund Direct Growth
-+7.92%
++8.01%
 3Y
 HDFC Mid Cap Fund Direct Growth
-+14.39%
++14.46%
 3Y
 FAQs
 How to Invest in ICICI Prudential Technology Direct Plan Growth?
@@ -691,17 +695,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in ICICI Prudential Technology Direct Plan Growth as SIP or lumpsum as per your
         investment objective and risk tolerance
 What kind of returns does ICICI Prudential Technology Direct Plan Growth provide?
-The ICICI Prudential Technology Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 18.85% since its inception.
+The ICICI Prudential Technology Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 18.86% since its inception.
 How much expense ratio is charged by ICICI Prudential Technology Direct Plan Growth?
 The term
 Expense Ratio
 used for ICICI Prudential Technology Direct Plan Growth or any other mutual fund is the annual
         charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Technology Direct Plan Growth is 1.24% as of 09 Dec 2026...
+The Expense Ratio of ICICI Prudential Technology Direct Plan Growth is 1.23% as of 10 Dec 2026...
 What is the AUM of ICICI Prudential Technology Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Technology Direct Plan Growth is ₹13,154.25Cr as of 09 Dec 2026.
+of ICICI Prudential Technology Direct Plan Growth is ₹13,316.03Cr as of 10 Dec 2026.
 How to Redeem ICICI Prudential Technology Direct Plan Growth?
 If you want to sell your ICICI Prudential Technology Direct Plan Growth holdings, go to your holding on the app or
         web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -714,7 +718,7 @@ Lumpsum
 investment of ICICI Prudential Technology Direct Plan Growth based on
         your investment objective and risk tolerance.
 What is the NAV of ICICI Prudential Technology Direct Plan Growth?
-The NAV of ICICI Prudential Technology Direct Plan Growth is ₹216.47 as of 08 Dec 2026.
+The NAV of ICICI Prudential Technology Direct Plan Growth is ₹218.95 as of 09 Dec 2026.
 What is the PE and PB ratio of ICICI Prudential Technology Direct Plan Growth?
 The
 PE ratio
