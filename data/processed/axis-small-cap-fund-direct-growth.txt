@@ -23,7 +23,7 @@ Axis Small Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio
 8
 9
 .
-9
+7
 0
 1
 2
@@ -34,7 +34,7 @@ Axis Small Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio
 7
 8
 9
-9
+3
 0
 1
 2
@@ -47,143 +47,143 @@ Axis Small Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio
 9
 %
 3Y annualised
-+0.15%
+-0.65%
 1D
 NAV by date, 3Y range
 Date
 NAV
-10 Dec 2023
-₹94.53
-28 Dec 2023
-₹97.15
-15 Jan 2024
-₹98.99
-05 Feb 2024
-₹101.81
-22 Feb 2024
-₹101.90
-12 Mar 2024
-₹93.52
-01 Apr 2024
-₹100.65
-22 Apr 2024
-₹101.95
-09 May 2024
-₹100.90
-29 May 2024
-₹104.36
-18 Jun 2024
-₹112.88
-04 Jul 2024
-₹117.54
-24 Jul 2024
-₹115.98
-12 Aug 2024
-₹115.21
-29 Aug 2024
+11 Dec 2023
+₹94.37
+31 Dec 2023
+₹97.08
+16 Jan 2024
+₹98.45
+06 Feb 2024
+₹102.30
+25 Feb 2024
+₹101.74
+13 Mar 2024
+₹94.77
+02 Apr 2024
+₹101.21
+23 Apr 2024
+₹102.75
+12 May 2024
+₹100.76
+30 May 2024
+₹105.28
+19 Jun 2024
+₹113.12
+07 Jul 2024
+₹116.79
+25 Jul 2024
+₹117.51
+13 Aug 2024
+₹115.14
+30 Aug 2024
 ₹120.93
-16 Sep 2024
-₹125.35
-06 Oct 2024
-₹120.60
-23 Oct 2024
-₹118.87
-11 Nov 2024
-₹118.09
-01 Dec 2024
-₹122.30
-18 Dec 2024
-₹124.99
-06 Jan 2025
-₹122.80
-23 Jan 2025
-₹113.48
-11 Feb 2025
-₹109.26
-02 Mar 2025
-₹102.28
-20 Mar 2025
-₹110.75
-08 Apr 2025
-₹105.12
-29 Apr 2025
-₹112.07
-19 May 2025
-₹117.45
-04 Jun 2025
-₹121.66
-22 Jun 2025
-₹121.54
-09 Jul 2025
-₹125.30
-28 Jul 2025
-₹123.58
-13 Aug 2025
-₹121.04
-02 Sep 2025
-₹122.56
-21 Sep 2025
-₹124.85
-08 Oct 2025
-₹122.33
-29 Oct 2025
-₹125.69
-18 Nov 2025
-₹124.77
-03 Dec 2025
-₹122.24
-22 Dec 2025
-₹122.44
-11 Jan 2026
-₹118.36
-29 Jan 2026
+17 Sep 2024
+₹125.00
+07 Oct 2024
+₹122.15
+24 Oct 2024
+₹117.15
+12 Nov 2024
+₹115.61
+02 Dec 2024
+₹123.57
+19 Dec 2024
+₹122.53
+07 Jan 2025
+₹121.80
+26 Jan 2025
+₹110.88
+12 Feb 2025
+₹108.73
+03 Mar 2025
+₹103.05
+23 Mar 2025
+₹111.90
+10 Apr 2025
+₹107.88
+01 May 2025
+₹111.50
+20 May 2025
+₹117.89
+05 Jun 2025
+₹122.36
+23 Jun 2025
+₹122.36
+10 Jul 2025
+₹124.35
+29 Jul 2025
+₹123.62
+17 Aug 2025
+₹122.79
+03 Sep 2025
+₹122.35
+22 Sep 2025
+₹124.55
+09 Oct 2025
+₹123.05
+30 Oct 2025
+₹125.15
+19 Nov 2025
+₹124.60
+04 Dec 2025
+₹121.50
+23 Dec 2025
+₹122.22
+12 Jan 2026
+₹119.13
+30 Jan 2026
 ₹116.75
-16 Feb 2026
-₹120.08
-05 Mar 2026
-₹115.24
-24 Mar 2026
-₹112.29
-14 Apr 2026
-₹118.60
-04 May 2026
-₹124.56
-21 May 2026
-₹124.14
-08 Jun 2026
-₹124.43
-28 Jun 2026
-₹129.71
-15 Jul 2026
-₹133.23
-02 Aug 2026
-₹134.53
-19 Aug 2026
+17 Feb 2026
+₹120.56
+08 Mar 2026
+₹113.28
+26 Mar 2026
+₹110.38
+15 Apr 2026
+₹119.55
+05 May 2026
+₹126.14
+24 May 2026
+₹125.37
+09 Jun 2026
+₹123.34
+29 Jun 2026
+₹130.58
+16 Jul 2026
+₹132.30
+03 Aug 2026
+₹134.42
+20 Aug 2026
 ₹137.98
-07 Sep 2026
-₹138.49
-24 Sep 2026
-₹136.07
-14 Oct 2026
-₹132.06
-02 Nov 2026
-₹129.24
-19 Nov 2026
-₹135.88
-09 Dec 2026
-₹139.22
+08 Sep 2026
+₹138.15
+27 Sep 2026
+₹134.11
+15 Oct 2026
+₹131.63
+03 Nov 2026
+₹131.11
+22 Nov 2026
+₹135.11
+10 Dec 2026
+₹139.14
 1M
 6M
 1Y
 3Y
 5Y
 All
-NAV: 10 Dec '26
-₹139.22
+NAV: 11 Dec '26
+₹139.14
 Min. for SIP
 ₹100
 Fund size (AUM)
-₹29,231.15 Cr
+₹31,810.11 Cr
 Expense ratio
 0.69%
 Rating
@@ -195,177 +195,213 @@ Monthly investment
 ₹100
 1 year
 ₹1,200
-₹1,333
-+11.08%
+₹1,324
++10.33%
 3 years
 ₹3,600
-₹4,279
-+18.86%
+₹4,251
++18.08%
 5 years
 ₹6,000
-₹8,861
-+47.68%
+₹8,799
++46.65%
 10 years
 ₹12,000
-₹34,922
-+191.02%
-Holdings (132)
+₹34,662
++188.85%
+Holdings (133)
 Others CBLO
 Unspecified
 CBLO
-8.46%
+6.15%
 Torrent Pharmaceuticals Ltd
 Healthcare
 Equity
-2.34%
+2.41%
 Krishna Institute Of Medical Sciences Ltd
 Healthcare
 Equity
-2.28%
-CCL Products (India) Ltd
-Consumer Staples
-Equity
-2.13%
+2.33%
 Sai Life Sciences Ltd.
 Healthcare
 Equity
-1.97%
-City Union Bank Ltd
-Financial
-Equity
-1.92%
+2.13%
 Sansera Engineering Ltd
 Consumer Discretionary
 Equity
-1.77%
+1.93%
+CCL Products (India) Ltd
+Consumer Staples
+Equity
+1.93%
+City Union Bank Ltd
+Financial
+Equity
+1.90%
 Navin Fluorine International Ltd
 Materials
 Equity
-1.55%
+1.71%
 Brigade Enterprises Ltd
 Real Estate
 Equity
-1.48%
-Karur Vysya Bank Ltd
-Financial
-Equity
-1.48%
-PNB Housing Finance Ltd
-Financial
-Equity
-1.45%
-Avalon Technologies Ltd.
-Industrials
-Equity
-1.42%
-Syrma SGS Technology Ltd
-Technology
-Equity
-1.38%
+1.62%
 Craftsman Automation Ltd
 Consumer Discretionary
 Equity
-1.38%
-Welspun Corp Ltd
-Materials
-Equity
-1.37%
-Gland Pharma Ltd
-Healthcare
-Equity
-1.36%
-Blue Star Ltd
-Industrials
-Equity
-1.35%
+1.54%
 HDFC Bank Ltd
 Financial
 Equity
-1.29%
-Cholamandalam Financial Holdings Ltd
+1.50%
+PNB Housing Finance Ltd
 Financial
 Equity
-1.28%
+1.47%
+Gland Pharma Ltd
+Healthcare
+Equity
+1.40%
+Karur Vysya Bank Ltd
+Financial
+Equity
+1.34%
+Blue Star Ltd
+Industrials
+Equity
+1.34%
 Minda Corporation Ltd
 Consumer Discretionary
 Equity
-1.25%
-Kalpataru Power Transmission Ltd
-Industrials
-Equity
-1.17%
-Phoenix Mills Ltd
-Real Estate
-Equity
-1.13%
+1.31%
 Multi Commodity Exchange Of India Ltd
 Financial
 Equity
-1.10%
+1.30%
+Syrma SGS Technology Ltd
+Technology
+Equity
+1.26%
+Avalon Technologies Ltd.
+Industrials
+Equity
+1.26%
+Welspun Corp Ltd
+Industrials
+Equity
+1.25%
+Phoenix Mills Ltd
+Real Estate
+Equity
+1.23%
+Cholamandalam Financial Holdings Ltd
+Financial
+Equity
+1.22%
+Emcure Pharmaceuticals Ltd.
+Healthcare
+Equity
+1.21%
+RBL Bank Ltd
+Financial
+Equity
+1.18%
+CNX NIFTY-DEC2026
+Financial
+Index Derivatives
+1.17%
 Fine Organic Industries Ltd
 Materials
 Equity
-1.09%
-Kirloskar Oil Engines Ltd
+1.16%
+Kalpataru Power Transmission Ltd
 Industrials
 Equity
-1.06%
-TBO Tek Ltd.
-Consumer Discretionary
+1.07%
+Narayana Hrudayalaya Ltd
+Healthcare
 Equity
 1.05%
+Aditya Infotech Ltd.
+Technology
+Equity
+1.02%
 Vijaya Diagnostic Centre Ltd
 Healthcare
 Equity
 1.02%
-Galaxy Surfactants Ltd
-Materials
-Equity
-1.02%
-Aditya Infotech Ltd.
-Technology
-Equity
-0.98%
-Narayana Hrudayalaya Ltd
+Piramal Pharma Ltd
 Healthcare
 Equity
-0.98%
-S.J.S Enterprises Ltd
+1.01%
+Delhivery Ltd
+Industrials
+Equity
+1.00%
+KFin Technologies Ltd
+Financial
+Equity
+0.96%
+TBO Tek Ltd.
 Consumer Discretionary
 Equity
-0.98%
+0.96%
 Cyient Ltd
 Technology
 Equity
-0.97%
-RBL Bank Ltd
-Financial
+0.95%
+S.J.S Enterprises Ltd
+Consumer Discretionary
 Equity
 0.94%
-Vesuvius India Ltd
+Kirloskar Oil Engines Ltd
 Industrials
 Equity
-0.85%
-Can Fin Homes Ltd
-Financial
+0.93%
+Galaxy Surfactants Ltd
+Materials
 Equity
-0.82%
-Coforge Ltd
-Technology
+0.92%
+Sudeep Pharma Ltd.
+Healthcare
 Equity
-0.79%
-Union Bank of India
-Financial
+0.92%
+DOMS Industries Ltd.
+Industrials
 Equity
-0.78%
+0.86%
+Neogen Chemicals Ltd
+Materials
+Equity
+0.84%
 Radico Khaitan Ltd
 Consumer Staples
 Equity
-0.78%
-RateGain Travel Technologies Ltd
-Technology
+0.84%
+Union Bank of India
+Financial
+Equity
+0.83%
+Central Depository Services (India) Ltd
+Financial
+Equity
+0.83%
+Vesuvius India Ltd
+Industrials
+Equity
+0.80%
+Happy Forgings Ltd.
+Materials
 Equity
 0.76%
+Data Patterns (India) Ltd
+Industrials
+Equity
+0.75%
+Coforge Ltd
+Technology
+Equity
+0.75%
 Sagility India Ltd.
 Industrials
 Equity
@@ -373,96 +409,68 @@ Equity
 Laurus Labs Ltd
 Healthcare
 Equity
-0.74%
-DOMS Industries Ltd.
-Industrials
-Equity
-0.74%
-Sudeep Pharma Ltd.
-Healthcare
+0.73%
+Mrs. Bectors Food Specialities Ltd
+Consumer Staples
 Equity
 0.73%
-DEWAN HOUSING FINANCE CORP. LTD. EQ
-Financial
-Equity
-0.73%
-Data Patterns (India) Ltd
-Industrials
+Gujarat Fluorochemicals Ltd
+Materials
 Equity
 0.72%
-KFin Technologies Ltd
+JK Lakshmi Cement Ltd
+Materials
+Equity
+0.72%
+Reliance Industries Ltd
+Energy & Utilities
+Equity
+0.70%
+DEWAN HOUSING FINANCE CORP. LTD. EQ
 Financial
 Equity
 0.70%
 Ujjivan Small Finance Bank Ltd
 Financial
 Equity
-0.70%
-Delhivery Ltd
-Industrials
-Equity
-0.69%
-Gujarat Fluorochemicals Ltd
-Materials
-Equity
-0.68%
-Neogen Chemicals Ltd
-Materials
-Equity
 0.68%
 PG Electroplast Ltd
 Industrials
-Equity
-0.68%
-JK Lakshmi Cement Ltd
-Materials
 Equity
 0.67%
 Sudarshan Chemical Industries Ltd
 Materials
 Equity
-0.66%
-R R Kabel Ltd.
+0.67%
+Affle (India) Ltd
 Industrials
 Equity
 0.66%
 Healthcare Global Enterprises Ltd
 Healthcare
 Equity
-0.66%
-Kaynes Technology India Ltd
-Industrials
-Equity
 0.65%
-Emcure Pharmaceuticals Ltd.
-Healthcare
-Equity
-0.65%
-Niva Bupa Health Insurance Company Ltd.
+Can Fin Homes Ltd
 Financial
 Equity
 0.64%
-Reliance Industries Ltd
-Energy & Utilities
-Equity
-0.64%
-Carborundum Universal Ltd
-Materials
+PB Fintech Ltd
+Financial
 Equity
 0.64%
 Pine Labs Ltd.
 Technology
 Equity
+0.64%
+Dhoot Transmission Ltd
+Consumer Discretionary
+Equity
 0.63%
-Mrs. Bectors Food Specialities Ltd
+Balrampur Chini Mills Ltd
 Consumer Staples
 Equity
-0.63%
-Happy Forgings Ltd.
-Materials
-Equity
-0.61%
-PB Fintech Ltd
+0.62%
+Computer Age Management Services Ltd
 Financial
 Equity
 0.61%
@@ -470,207 +478,191 @@ Crompton Greaves Consumer Electricals Ltd
 Consumer Discretionary
 Equity
 0.61%
-Inventurus Knowledge Solutions Ltd.
-Industrials
+Niva Bupa Health Insurance Company Ltd.
+Financial
 Equity
-0.60%
+0.61%
 Timken India Ltd
 Industrials
 Equity
-0.60%
-CreditAccess Grameen Ltd
-Financial
+0.61%
+Carborundum Universal Ltd
+Materials
 Equity
-0.60%
+0.59%
+RateGain Travel Technologies Ltd
+Technology
+Equity
+0.58%
 Jubilant Ingrevia Ltd
 Materials
-Equity
-0.59%
-Computer Age Management Services Ltd
-Financial
-Equity
-0.59%
-Balrampur Chini Mills Ltd
-Consumer Staples
-Equity
-0.59%
-Affle (India) Ltd
-Industrials
-Equity
-0.59%
-Ahluwalia Contracts (India) Ltd
-Industrials
-Equity
-0.58%
-Grindwell Norton Ltd
-Materials
-Equity
-0.58%
-Azad Engineering Ltd.
-Industrials
 Equity
 0.57%
 Tech Mahindra Ltd
 Technology
 Equity
-0.57%
-Net Receivables
-Unspecified
-Net Receivables
-0.53%
-RHI Magnesita India Ltd
-Materials
+0.56%
+Ahluwalia Contracts (India) Ltd
+Industrials
 Equity
-0.52%
-Chalet Hotels Ltd
-Consumer Discretionary
-Equity
-0.51%
-GOVERNMENT OF INDIA 36692 364 DAYS TBILL 06NV26 FV RS 100
-Financial
-Treasury Bills
-0.51%
-Piramal Pharma Ltd
-Healthcare
-Equity
-0.51%
-India Shelter Finance Corporation Ltd.
-Financial
-Equity
-0.50%
-Amber Enterprises India Ltd
-Consumer Discretionary
-Equity
-0.49%
-Equitas Small Finance Bank Ltd
-Financial
-Equity
-0.49%
-Onesource Specialty Pharma Ltd
-Healthcare
-Equity
-0.49%
+0.54%
 Rolex Rings Ltd
 Industrials
 Equity
-0.49%
-Apar Industries Ltd
-Diversified
+0.54%
+R R Kabel Ltd.
+Industrials
 Equity
-0.48%
-Ather Energy Ltd.
+0.53%
+Inventurus Knowledge Solutions Ltd.
+Industrials
+Equity
+0.53%
+Amber Enterprises India Ltd
 Consumer Discretionary
 Equity
-0.47%
-Devyani International Ltd
-Consumer Discretionary
+0.53%
+Azad Engineering Ltd.
+Industrials
 Equity
-0.47%
-Aditya Vision Ltd
-Consumer Discretionary
-Equity
-0.45%
-Central Depository Services (India) Ltd
+0.53%
+CreditAccess Grameen Ltd
 Financial
 Equity
-0.45%
-Mahindra Lifespace Developers Ltd
-Real Estate
-Equity
-0.45%
-Rainbow Childrens Medicare Ltd
-Healthcare
-Equity
-0.44%
-Coal India Ltd
-Materials
-Equity
-0.44%
-Gokaldas Exports Ltd
-Consumer Discretionary
-Equity
-0.44%
+0.53%
 Time Technoplast Ltd
 Materials
 Equity
-0.43%
-CESC Ltd
-Energy & Utilities
-Equity
-0.43%
-Mahindra CIE Automotive Ltd
+0.52%
+Gokaldas Exports Ltd
 Consumer Discretionary
 Equity
-0.42%
-Orient Electric Ltd
+0.51%
+Chalet Hotels Ltd
 Consumer Discretionary
 Equity
-0.42%
-Anant Raj Ltd
-Real Estate
+0.50%
+Grindwell Norton Ltd
+Materials
 Equity
-0.40%
+0.50%
+Ather Energy Ltd.
+Consumer Discretionary
+Equity
+0.50%
+India Shelter Finance Corporation Ltd.
+Financial
+Equity
+0.49%
+RHI Magnesita India Ltd
+Industrials
+Equity
+0.48%
+Chemplast Sanmar Ltd
+Materials
+Equity
+0.47%
+GOVERNMENT OF INDIA 37817 182 DAYS TBILL 04FB27 FV RS 100
+Financial
+Treasury Bills
+0.47%
 Alembic Pharmaceuticals Ltd
 Healthcare
 Equity
+0.46%
+Devyani International Ltd
+Consumer Discretionary
+Equity
+0.46%
+Deepak Fertilisers & Petrochemicals Corporation Ltd
+Materials
+Equity
+0.45%
+Onesource Specialty Pharma Ltd
+Healthcare
+Equity
+0.44%
+Equitas Small Finance Bank Ltd
+Financial
+Equity
+0.44%
+Mahindra CIE Automotive Ltd
+Consumer Discretionary
+Equity
+0.43%
+Aditya Vision Ltd
+Consumer Discretionary
+Equity
+0.43%
+Rainbow Childrens Medicare Ltd
+Healthcare
+Equity
+0.42%
+Coal India Ltd
+Materials
+Equity
+0.41%
+Mahindra Lifespace Developers Ltd
+Real Estate
+Equity
+0.41%
+CESC Ltd
+Energy & Utilities
+Equity
 0.40%
+Apar Industries Ltd
+Industrials
+Equity
+0.39%
+Orient Electric Ltd
+Consumer Discretionary
+Equity
+0.39%
 Tata Consumer Products Ltd
 Consumer Staples
 Equity
 0.39%
-Chemplast Sanmar Ltd
-Materials
+Anant Raj Ltd
+Real Estate
 Equity
-0.38%
-Birlasoft Ltd
+0.37%
+Kaynes Technology India Ltd
 Technology
 Equity
 0.37%
 OnEMI Technology Solutions Ltd.
 Technology
 Equity
-0.36%
-Deepak Fertilisers & Petrochemicals Corporation Ltd
-Materials
-Equity
-0.36%
+0.37%
 Arvind Fashions Ltd
 Consumer Discretionary
 Equity
-0.35%
-Dhoot Transmission Ltd
-Consumer Discretionary
-Equity
-0.34%
-Aarti Industries Ltd
-Materials
-Equity
-0.30%
+0.33%
 Alicon Castalloy Ltd
 Consumer Discretionary
 Equity
-0.29%
-Aptus Value Housing Finance India Ltd
-Financial
+0.32%
+Birlasoft Ltd
+Technology
 Equity
-0.29%
+0.31%
+Aarti Industries Ltd
+Materials
+Equity
+0.27%
 DHFL VYSYA HOUSING FINANCE LIMITED EQ
 Financial
 Equity
-0.28%
+0.26%
+Aptus Value Housing Finance India Ltd
+Financial
+Equity
+0.25%
 Strides Pharma Science Ltd
 Healthcare
 Equity
-0.27%
-Ellenbarrie Industrial Gases Ltd
-Materials
-Equity
-0.25%
-Suprajit Engineering Ltd
-Consumer Discretionary
-Equity
-0.22%
-Firstsource Solutions Ltd
+0.23%
+Titagarh Wagons Ltd
 Industrials
 Equity
 0.22%
@@ -681,63 +673,75 @@ Equity
 Tenneco Clean Air India Ltd.
 Consumer Discretionary
 Equity
-0.22%
-Shriram Pistons & Rings Ltd
-Consumer Discretionary
-Equity
-0.22%
-Titagarh Wagons Ltd
-Industrials
-Equity
 0.21%
-Midwest Ltd.
-Materials
-Equity
-0.21%
-Travel Food Services Ltd.
-Consumer Discretionary
-Equity
-0.18%
-Engineers India Ltd
-Industrials
-Equity
-0.18%
-Power Grid Corporation of India Ltd
-Energy & Utilities
-Equity
-0.17%
-Heidelberg Cement India Ltd
-Materials
-Equity
-0.16%
 PDS Ltd
 Consumer Discretionary
 Equity
-0.16%
-PNC Infratech Ltd
+0.21%
+Ellenbarrie Industrial Gases Ltd
+Materials
+Equity
+0.21%
+Suprajit Engineering Ltd
+Consumer Discretionary
+Equity
+0.20%
+Shriram Pistons & Rings Ltd
+Consumer Discretionary
+Equity
+0.19%
+Engineers India Ltd
 Industrials
 Equity
-0.15%
+0.19%
+Firstsource Solutions Ltd
+Industrials
+Equity
+0.19%
+Midwest Ltd.
+Materials
+Equity
+0.17%
+Power Grid Corporation of India Ltd
+Energy & Utilities
+Equity
+0.16%
 INDO-MIM Ltd.
 Industrials
 Equity
-0.15%
+0.16%
+Travel Food Services Ltd.
+Consumer Discretionary
+Equity
+0.16%
 Bonfiglioli Transmissions Ltd.
 Industrials
 Equity
-0.12%
+0.14%
 SEDEMAC Mechatronics Ltd.
 Industrials
 Equity
 0.11%
-Century Textiles & Industries Ltd
+Heidelberg Cement India Ltd
 Materials
 Equity
-0.08%
+0.09%
+ITC Hotels Ltd
+Consumer Discretionary
+Equity
+0.09%
+PNC Infratech Ltd
+Industrials
+Equity
+0.03%
 PTC Industries Ltd
 Materials
 Equity
 0.02%
+Net Payables
+Unspecified
+Net Payables
+-0.64%
 See All
 Min. for 1st investment
 ₹100
@@ -754,9 +758,9 @@ Returns and rankings
 Annualised returns
 Absolute returns
 Fund returns
-+14.0%
-+15.7%
-+20.2%
++13.7%
++15.5%
++20.1%
 +22.4%
 Category average (Equity Small Cap)
 +12.6%
@@ -790,24 +794,24 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Check past data
 Compare similar funds
 Invesco India Small Cap Fund Direct Growth
-+27.27%
-+21.47%
-19,339.55
++27.90%
++21.24%
+19,297.84
 ITI Small Cap Fund Direct Growth
-+27.95%
-+20.39%
-3,597.03
++28.01%
++20.02%
+3,936.31
 Bandhan Small Cap Fund Direct Growth
-+13.68%
-+19.85%
++13.44%
++19.60%
 38,707.51
 Quant Small Cap Fund Direct Plan Growth
-+14.62%
-+12.97%
++14.26%
++12.79%
 35,265.52
 Nippon India Small Cap Fund Direct Growth
-+12.51%
-+12.09%
++12.36%
++11.88%
 82,507.19
 Compare
 Fund management
@@ -901,7 +905,7 @@ Axis Services Opportunities Fund Direct Growth
 Axis Gold and Silver Passive FoF Direct Growth
 About Axis Small Cap Fund Direct Growth
 Axis Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Axis Mutual Fund. This scheme was made available to investors on 03 Sep 2009. Mayank Hyanki is the Current Fund Manager of Axis Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹3,
-Axis Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Axis Mutual Fund. This scheme was made available to investors on 03 Sep 2009. Mayank Hyanki is the Current Fund Manager of Axis Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹3,69,413 Cr and the Latest NAV as of 10 Dec 2026 is ₹139.22.
+Axis Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Axis Mutual Fund. This scheme was made available to investors on 03 Sep 2009. Mayank Hyanki is the Current Fund Manager of Axis Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹3,69,413 Cr and the Latest NAV as of 11 Dec 2026 is ₹139.14.
 The Axis Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% for investments beyond 10% if redeemed within 12 months
 ...Read more
 Investment Objective
@@ -941,16 +945,16 @@ Name
 Axis Small Cap Fund Direct IDCW
 Recently viewed
 Nippon India Small Cap Fund Direct Growth
-+12.09%
++11.88%
 3Y
 ICICI Prudential Technology Direct Plan Growth
-+6.93%
++7.33%
 3Y
 HDFC Small Cap Fund Direct Growth
-+8.01%
++7.68%
 3Y
 HDFC Mid Cap Fund Direct Growth
-+14.46%
++14.10%
 3Y
 FAQs
 How to Invest in Axis Small Cap Fund Direct Growth?
@@ -963,17 +967,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in Axis Small Cap Fund Direct Growth as SIP or lumpsum as per your
         investment objective and risk tolerance
 What kind of returns does Axis Small Cap Fund Direct Growth provide?
-The Axis Small Cap Fund Direct Growth has been there from 29 Nov 2013 and the average annual returns provided by this fund is 22.45% since its inception.
+The Axis Small Cap Fund Direct Growth has been there from 29 Nov 2013 and the average annual returns provided by this fund is 22.38% since its inception.
 How much expense ratio is charged by Axis Small Cap Fund Direct Growth?
 The term
 Expense Ratio
 used for Axis Small Cap Fund Direct Growth or any other mutual fund is the annual
         charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of Axis Small Cap Fund Direct Growth is 0.69% as of 10 Dec 2026...
+The Expense Ratio of Axis Small Cap Fund Direct Growth is 0.69% as of 11 Dec 2026...
 What is the AUM of Axis Small Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of Axis Small Cap Fund Direct Growth is ₹29,231.15Cr as of 10 Dec 2026.
+of Axis Small Cap Fund Direct Growth is ₹31,810.11Cr as of 11 Dec 2026.
 How to Redeem Axis Small Cap Fund Direct Growth?
 If you want to sell your Axis Small Cap Fund Direct Growth holdings, go to your holding on the app or
         web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -986,7 +990,7 @@ Lumpsum
 investment of Axis Small Cap Fund Direct Growth based on
         your investment objective and risk tolerance.
 What is the NAV of Axis Small Cap Fund Direct Growth?
-The NAV of Axis Small Cap Fund Direct Growth is ₹139.22 as of 10 Dec 2026.
+The NAV of Axis Small Cap Fund Direct Growth is ₹139.14 as of 11 Dec 2026.
 What is the PE and PB ratio of Axis Small Cap Fund Direct Growth?
 The
 PE ratio
