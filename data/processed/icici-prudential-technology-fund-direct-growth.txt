@@ -12,7 +12,7 @@ ICICI Prudential Technology Direct Plan Growth - NAV, Mutual Fund Performance & 
 8
 9
 .
-8
+6
 0
 1
 2
@@ -23,7 +23,7 @@ ICICI Prudential Technology Direct Plan Growth - NAV, Mutual Fund Performance & 
 7
 8
 9
-3
+8
 0
 1
 2
@@ -41,124 +41,124 @@ ICICI Prudential Technology Direct Plan Growth - NAV, Mutual Fund Performance & 
 NAV by date, 3Y range
 Date
 NAV
-12 Dec 2023
-₹176.28
+13 Dec 2023
+₹180.99
 01 Jan 2024
 ₹185.80
-17 Jan 2024
-₹193.29
+18 Jan 2024
+₹196.09
 07 Feb 2024
 ₹200.27
-25 Feb 2024
-₹197.43
+26 Feb 2024
+₹198.87
 14 Mar 2024
 ₹196.85
-02 Apr 2024
-₹190.22
+03 Apr 2024
+₹191.35
 23 Apr 2024
 ₹186.08
-12 May 2024
-₹183.41
+13 May 2024
+₹183.81
 30 May 2024
 ₹183.05
-18 Jun 2024
-₹195.92
+19 Jun 2024
+₹196.19
 07 Jul 2024
 ₹209.30
-24 Jul 2024
-₹219.85
+25 Jul 2024
+₹224.93
 12 Aug 2024
 ₹217.54
-29 Aug 2024
-₹235.86
+01 Sep 2024
+₹236.23
 17 Sep 2024
 ₹234.77
-06 Oct 2024
-₹233.23
+07 Oct 2024
+₹235.31
 23 Oct 2024
 ₹230.91
-11 Nov 2024
-₹231.63
+12 Nov 2024
+₹229.74
 02 Dec 2024
 ₹239.18
-18 Dec 2024
-₹244.18
+19 Dec 2024
+₹238.74
 07 Jan 2025
 ₹237.45
-23 Jan 2025
-₹234.12
+26 Jan 2025
+₹226.83
 11 Feb 2025
 ₹229.09
-02 Mar 2025
-₹207.91
+03 Mar 2025
+₹206.61
 20 Mar 2025
 ₹208.29
-07 Apr 2025
-₹193.46
+08 Apr 2025
+₹190.94
 29 Apr 2025
 ₹208.10
-18 May 2025
-₹217.34
+19 May 2025
+₹216.24
 04 Jun 2025
 ₹219.88
-22 Jun 2025
-₹224.79
+23 Jun 2025
+₹224.95
 09 Jul 2025
 ₹227.21
-27 Jul 2025
-₹217.03
+28 Jul 2025
+₹218.06
 13 Aug 2025
 ₹214.81
-02 Sep 2025
-₹219.20
+03 Sep 2025
+₹217.62
 21 Sep 2025
 ₹221.57
-08 Oct 2025
-₹221.07
+09 Oct 2025
+₹220.99
 29 Oct 2025
 ₹225.70
-17 Nov 2025
-₹224.41
+18 Nov 2025
+₹228.64
 04 Dec 2025
 ₹235.01
-22 Dec 2025
-₹239.33
+23 Dec 2025
+₹238.21
 11 Jan 2026
 ₹231.01
-29 Jan 2026
-₹227.81
+01 Feb 2026
+₹227.27
 17 Feb 2026
 ₹206.38
-08 Mar 2026
-₹188.62
+09 Mar 2026
+₹188.59
 26 Mar 2026
 ₹183.86
-15 Apr 2026
-₹198.13
+16 Apr 2026
+₹198.73
 05 May 2026
 ₹191.06
-21 May 2026
-₹189.63
+24 May 2026
+₹190.80
 10 Jun 2026
 ₹184.92
-29 Jun 2026
-₹181.40
+30 Jun 2026
+₹180.68
 16 Jul 2026
 ₹196.16
-03 Aug 2026
-₹207.67
+04 Aug 2026
+₹207.74
 20 Aug 2026
 ₹206.14
-07 Sep 2026
-₹201.64
+08 Sep 2026
+₹197.73
 27 Sep 2026
 ₹192.14
-14 Oct 2026
-₹203.79
+15 Oct 2026
+₹207.80
 03 Nov 2026
 ₹208.46
-22 Nov 2026
-₹208.41
+24 Nov 2026
+₹209.72
 10 Dec 2026
 ₹215.88
 1M
@@ -184,20 +184,20 @@ Monthly investment
 ₹100
 1 year
 ₹1,200
-₹1,284
-+7.00%
+₹1,283
++6.92%
 3 years
 ₹3,600
-₹3,721
-+3.36%
+₹3,720
++3.33%
 5 years
 ₹6,000
-₹7,070
-+17.83%
+₹7,068
++17.80%
 10 years
 ₹12,000
-₹27,822
-+131.85%
+₹27,807
++131.72%
 Holdings (80)
 Bharti Airtel Ltd
 Technology
@@ -535,19 +535,19 @@ Returns and rankings
 Annualised returns
 Absolute returns
 Fund returns
-+6.8%
++6.7%
 +4.2%
 +18.3%
 +18.8%
 Category average (Equity Sectoral)
-+6.8%
-+5.0%
-+18.0%
-+18.0%
++7.2%
++5.4%
++18.1%
++18.2%
 Rank (Equity Sectoral)
 5
-4
-2
+5
+3
 --
 Expense ratio
 A fee payable to a mutual fund house for managing your mutual fund investments.     It is the total percentage of a company's fund assets used for administrative, management, advertising, and other expenses.
@@ -701,11 +701,11 @@ The term
 Expense Ratio
 used for ICICI Prudential Technology Direct Plan Growth or any other mutual fund is the annual
         charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Technology Direct Plan Growth is 1.23% as of 12 Dec 2026...
+The Expense Ratio of ICICI Prudential Technology Direct Plan Growth is 1.23% as of 13 Dec 2026...
 What is the AUM of ICICI Prudential Technology Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Technology Direct Plan Growth is ₹13,316.03Cr as of 12 Dec 2026.
+of ICICI Prudential Technology Direct Plan Growth is ₹13,316.03Cr as of 13 Dec 2026.
 How to Redeem ICICI Prudential Technology Direct Plan Growth?
 If you want to sell your ICICI Prudential Technology Direct Plan Growth holdings, go to your holding on the app or
         web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
