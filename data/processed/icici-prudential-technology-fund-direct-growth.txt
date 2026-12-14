@@ -41,86 +41,86 @@ ICICI Prudential Technology Direct Plan Growth - NAV, Mutual Fund Performance & 
 NAV by date, 3Y range
 Date
 NAV
-13 Dec 2023
-₹180.99
-01 Jan 2024
-₹185.80
-18 Jan 2024
-₹196.09
-07 Feb 2024
-₹200.27
-26 Feb 2024
-₹198.87
-14 Mar 2024
-₹196.85
-03 Apr 2024
-₹191.35
-23 Apr 2024
-₹186.08
-13 May 2024
-₹183.81
-30 May 2024
-₹183.05
-19 Jun 2024
-₹196.19
-07 Jul 2024
-₹209.30
-25 Jul 2024
-₹224.93
-12 Aug 2024
-₹217.54
-01 Sep 2024
-₹236.23
-17 Sep 2024
-₹234.77
-07 Oct 2024
-₹235.31
-23 Oct 2024
-₹230.91
-12 Nov 2024
-₹229.74
-02 Dec 2024
-₹239.18
+14 Dec 2023
+₹187.24
+02 Jan 2024
+₹182.91
+22 Jan 2024
+₹193.34
+08 Feb 2024
+₹199.03
+27 Feb 2024
+₹198.26
+17 Mar 2024
+₹195.10
+04 Apr 2024
+₹190.62
+24 Apr 2024
+₹186.92
+14 May 2024
+₹185.01
+02 Jun 2024
+₹183.95
+20 Jun 2024
+₹198.18
+08 Jul 2024
+₹209.22
+28 Jul 2024
+₹223.95
+13 Aug 2024
+₹219.72
+02 Sep 2024
+₹235.23
+18 Sep 2024
+₹234.21
+08 Oct 2024
+₹237.04
+24 Oct 2024
+₹229.60
+13 Nov 2024
+₹230.15
+03 Dec 2024
+₹239.68
 19 Dec 2024
 ₹238.74
-07 Jan 2025
-₹237.45
+08 Jan 2025
+₹235.65
 26 Jan 2025
 ₹226.83
-11 Feb 2025
-₹229.09
+12 Feb 2025
+₹227.99
 03 Mar 2025
 ₹206.61
-20 Mar 2025
-₹208.29
+23 Mar 2025
+₹210.10
 08 Apr 2025
 ₹190.94
-29 Apr 2025
-₹208.10
+01 May 2025
+₹208.32
 19 May 2025
 ₹216.24
-04 Jun 2025
-₹219.88
+05 Jun 2025
+₹220.83
 23 Jun 2025
 ₹224.95
-09 Jul 2025
-₹227.21
+10 Jul 2025
+₹223.88
 28 Jul 2025
 ₹218.06
-13 Aug 2025
-₹214.81
+17 Aug 2025
+₹214.73
 03 Sep 2025
 ₹217.62
-21 Sep 2025
-₹221.57
+22 Sep 2025
+₹220.02
 09 Oct 2025
 ₹220.99
-29 Oct 2025
-₹225.70
+30 Oct 2025
+₹224.02
 18 Nov 2025
 ₹228.64
-04 Dec 2025
-₹235.01
+07 Dec 2025
+₹233.35
 23 Dec 2025
 ₹238.21
 11 Jan 2026
@@ -521,7 +521,7 @@ Net Payables
 -0.09%
 See All
 Min. for 1st investment
-₹5,000
+₹100
 Min. for 2nd investment
 ₹100
 Min. for SIP
@@ -540,7 +540,7 @@ Fund returns
 +18.3%
 +18.8%
 Category average (Equity Sectoral)
-+7.2%
++7.3%
 +5.4%
 +18.1%
 +18.2%
@@ -638,7 +638,7 @@ ICICI Prudential Innovation Fund Direct Growth
 About ICICI Prudential Technology Direct Plan Growth
 ICICI Prudential Technology Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Technology Direct Plan Growth fund. The fund currently
 ICICI Prudential Technology Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Technology Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,93,706 Cr and the Latest NAV as of 11 Dec 2026 is ₹215.88.
-The ICICI Prudential Technology Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹5,000. Exit load of 1% if redeemed within 15 days
+The ICICI Prudential Technology Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 15 days
 ...Read more
 Investment Objective
 The scheme will seek long term capital appreciation by investing in equity and equity related securities of technology and technology dependent companies. A large share of the AUM will be invested in the stocks under the Benchmark Index, however, the scheme may also invest in other companies which f
@@ -701,11 +701,11 @@ The term
 Expense Ratio
 used for ICICI Prudential Technology Direct Plan Growth or any other mutual fund is the annual
         charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Technology Direct Plan Growth is 1.23% as of 13 Dec 2026...
+The Expense Ratio of ICICI Prudential Technology Direct Plan Growth is 1.23% as of 14 Dec 2026...
 What is the AUM of ICICI Prudential Technology Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Technology Direct Plan Growth is ₹13,316.03Cr as of 13 Dec 2026.
+of ICICI Prudential Technology Direct Plan Growth is ₹13,316.03Cr as of 14 Dec 2026.
 How to Redeem ICICI Prudential Technology Direct Plan Growth?
 If you want to sell your ICICI Prudential Technology Direct Plan Growth holdings, go to your holding on the app or
         web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
