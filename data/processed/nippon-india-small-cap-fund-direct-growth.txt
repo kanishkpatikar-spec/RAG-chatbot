@@ -52,86 +52,86 @@ Nippon India Small Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portf
 NAV by date, 3Y range
 Date
 NAV
-18 Dec 2023
-₹151.63
-07 Jan 2024
-₹154.30
-24 Jan 2024
-₹155.26
-13 Feb 2024
-₹156.12
-29 Feb 2024
-₹159.43
-20 Mar 2024
-₹152.78
-08 Apr 2024
-₹163.13
-29 Apr 2024
-₹171.30
-16 May 2024
-₹175.33
-05 Jun 2024
-₹174.56
-24 Jun 2024
-₹188.15
-11 Jul 2024
-₹195.35
-30 Jul 2024
-₹200.26
-19 Aug 2024
-₹196.55
-04 Sep 2024
-₹201.66
-23 Sep 2024
-₹204.40
-10 Oct 2024
-₹201.51
-29 Oct 2024
-₹194.33
-18 Nov 2024
-₹188.48
-08 Dec 2024
-₹202.42
+19 Dec 2023
+₹147.90
+08 Jan 2024
+₹154.64
+28 Jan 2024
+₹156.98
+14 Feb 2024
+₹157.29
+03 Mar 2024
+₹159.92
+21 Mar 2024
+₹154.42
+09 Apr 2024
+₹164.15
+01 May 2024
+₹172.04
+20 May 2024
+₹175.65
+06 Jun 2024
+₹178.25
+25 Jun 2024
+₹188.57
+14 Jul 2024
+₹195.72
+31 Jul 2024
+₹199.07
+20 Aug 2024
+₹198.36
+05 Sep 2024
+₹200.08
+24 Sep 2024
+₹203.39
+13 Oct 2024
+₹201.93
+30 Oct 2024
+₹196.92
+20 Nov 2024
+₹187.12
+09 Dec 2024
+₹203.21
 26 Dec 2024
 ₹194.81
-13 Jan 2025
-₹181.72
+14 Jan 2025
+₹182.81
 30 Jan 2025
 ₹176.90
-17 Feb 2025
-₹160.78
+18 Feb 2025
+₹163.02
 09 Mar 2025
 ₹160.82
-26 Mar 2025
-₹167.66
+27 Mar 2025
+₹167.53
 16 Apr 2025
 ₹172.23
-06 May 2025
-₹172.29
+07 May 2025
+₹170.86
 25 May 2025
 ₹184.28
-10 Jun 2025
-₹191.10
+11 Jun 2025
+₹188.64
 29 Jun 2025
 ₹194.16
-15 Jul 2025
-₹196.27
+16 Jul 2025
+₹196.53
 03 Aug 2025
 ₹189.22
-20 Aug 2025
-₹190.00
+21 Aug 2025
+₹189.26
 09 Sep 2025
 ₹190.34
-25 Sep 2025
-₹186.59
+28 Sep 2025
+₹186.33
 15 Oct 2025
 ₹190.25
-05 Nov 2025
-₹189.86
+06 Nov 2025
+₹189.42
 24 Nov 2025
 ₹188.43
-10 Dec 2025
-₹184.58
+11 Dec 2025
+₹185.83
 30 Dec 2025
 ₹187.02
 19 Jan 2026
@@ -1274,10 +1274,10 @@ Fund returns
 +21.1%
 +23.4%
 Category average (Equity Small Cap)
-+12.7%
-+15.3%
-+18.4%
-+20.0%
++12.2%
++16.1%
++18.6%
++20.1%
 Rank (Equity Small Cap)
 19
 7
@@ -1481,13 +1481,13 @@ Name
 Nippon India Small Cap Fund Direct IDCW
 Recently viewed
 ICICI Prudential Technology Direct Plan Growth
-+4.03%
++4.21%
 3Y
 HDFC Small Cap Fund Direct Growth
-+6.66%
++6.95%
 3Y
 HDFC Mid Cap Fund Direct Growth
-+13.36%
++13.60%
 3Y
 FAQs
 How to Invest in Nippon India Small Cap Fund Direct Growth?
@@ -1506,11 +1506,11 @@ The term
 Expense Ratio
 used for Nippon India Small Cap Fund Direct Growth or any other mutual fund is the annual
         charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of Nippon India Small Cap Fund Direct Growth is 0.68% as of 19 Dec 2026...
+The Expense Ratio of Nippon India Small Cap Fund Direct Growth is 0.68% as of 20 Dec 2026...
 What is the AUM of Nippon India Small Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of Nippon India Small Cap Fund Direct Growth is ₹82,507.19Cr as of 19 Dec 2026.
+of Nippon India Small Cap Fund Direct Growth is ₹82,507.19Cr as of 20 Dec 2026.
 How to Redeem Nippon India Small Cap Fund Direct Growth?
 If you want to sell your Nippon India Small Cap Fund Direct Growth holdings, go to your holding on the app or
         web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
