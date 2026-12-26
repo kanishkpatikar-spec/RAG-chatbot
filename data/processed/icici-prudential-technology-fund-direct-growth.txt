@@ -1,6 +1,6 @@
 ICICI Prudential Technology Direct Plan Growth - NAV, Mutual Fund Performance & Portfolio
 +
-4
+3
 0
 1
 2
@@ -12,7 +12,7 @@ ICICI Prudential Technology Direct Plan Growth - NAV, Mutual Fund Performance & 
 8
 9
 .
-0
+3
 0
 1
 2
@@ -23,7 +23,7 @@ ICICI Prudential Technology Direct Plan Growth - NAV, Mutual Fund Performance & 
 7
 8
 9
-2
+9
 0
 1
 2
@@ -186,20 +186,20 @@ Monthly investment
 ₹100
 1 year
 ₹1,200
-₹1,247
-+3.92%
+₹1,227
++2.25%
 3 years
 ₹3,600
-₹3,622
-+0.61%
+₹3,560
+-1.11%
 5 years
 ₹6,000
-₹6,868
-+14.47%
+₹6,747
++12.45%
 10 years
 ₹12,000
-₹26,936
-+124.47%
+₹26,441
++120.34%
 Holdings (80)
 Bharti Airtel Ltd
 Technology
@@ -536,16 +536,16 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 Annualised returns
 Absolute returns
-+4.0%
-+3.0%
-+18.0%
-+18.6%
-+4.5%
-+4.8%
++3.4%
++2.5%
++17.8%
++18.4%
++3.6%
++3.8%
++17.5%
 +17.7%
-+18.0%
 5
-5
+4
 3
 --
 Expense ratio
@@ -694,17 +694,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in ICICI Prudential Technology Direct Plan Growth as SIP or lumpsum as per your
         investment objective and risk tolerance
 What kind of returns does ICICI Prudential Technology Direct Plan Growth provide?
-The ICICI Prudential Technology Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 18.55% since its inception.
+The ICICI Prudential Technology Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 18.39% since its inception.
 How much expense ratio is charged by ICICI Prudential Technology Direct Plan Growth?
 The term
 Expense Ratio
 used for ICICI Prudential Technology Direct Plan Growth or any other mutual fund is the annual
         charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Technology Direct Plan Growth is 1.24% as of 25 Dec 2026...
+The Expense Ratio of ICICI Prudential Technology Direct Plan Growth is 1.24% as of 26 Dec 2026...
 What is the AUM of ICICI Prudential Technology Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Technology Direct Plan Growth is ₹13,316.03Cr as of 25 Dec 2026.
+of ICICI Prudential Technology Direct Plan Growth is ₹13,316.03Cr as of 26 Dec 2026.
 How to Redeem ICICI Prudential Technology Direct Plan Growth?
 If you want to sell your ICICI Prudential Technology Direct Plan Growth holdings, go to your holding on the app or
         web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

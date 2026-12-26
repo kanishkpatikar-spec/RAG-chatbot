@@ -763,10 +763,10 @@ Absolute returns
 +15.7%
 +20.4%
 +22.3%
-+12.2%
-+16.1%
-+18.6%
-+20.1%
++11.8%
++15.8%
++18.8%
++19.9%
 14
 11
 2
@@ -947,7 +947,7 @@ Nippon India Small Cap Fund Direct Growth
 +10.61%
 3Y
 ICICI Prudential Technology Direct Plan Growth
-+4.02%
++3.39%
 3Y
 HDFC Small Cap Fund Direct Growth
 +6.61%
@@ -972,11 +972,11 @@ The term
 Expense Ratio
 used for Axis Small Cap Fund Direct Growth or any other mutual fund is the annual
         charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of Axis Small Cap Fund Direct Growth is 0.69% as of 25 Dec 2026...
+The Expense Ratio of Axis Small Cap Fund Direct Growth is 0.69% as of 26 Dec 2026...
 What is the AUM of Axis Small Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of Axis Small Cap Fund Direct Growth is ₹31,810.11Cr as of 25 Dec 2026.
+of Axis Small Cap Fund Direct Growth is ₹31,810.11Cr as of 26 Dec 2026.
 How to Redeem Axis Small Cap Fund Direct Growth?
 If you want to sell your Axis Small Cap Fund Direct Growth holdings, go to your holding on the app or
         web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
