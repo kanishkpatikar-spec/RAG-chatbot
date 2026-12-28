@@ -42,124 +42,124 @@ Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
 Date
 NAV
-26 Dec 2023
-₹187.67
+27 Dec 2023
+₹187.78
 14 Jan 2024
 ₹195.54
-01 Feb 2024
-₹197.51
+04 Feb 2024
+₹196.32
 20 Feb 2024
 ₹196.51
-10 Mar 2024
-₹195.24
+11 Mar 2024
+₹196.04
 30 Mar 2024
 ₹189.19
-17 Apr 2024
-₹185.07
+18 Apr 2024
+₹184.53
 07 May 2024
 ₹185.15
-26 May 2024
-₹189.47
+27 May 2024
+₹188.50
 12 Jun 2024
 ₹195.69
-01 Jul 2024
-₹206.66
+02 Jul 2024
+₹207.18
 21 Jul 2024
 ₹218.58
-06 Aug 2024
-₹217.45
+07 Aug 2024
+₹214.71
 26 Aug 2024
 ₹231.24
-11 Sep 2024
-₹239.14
+12 Sep 2024
+₹239.46
 30 Sep 2024
 ₹236.52
-17 Oct 2024
-₹235.06
+20 Oct 2024
+₹232.10
 06 Nov 2024
 ₹230.54
-26 Nov 2024
-₹238.68
+27 Nov 2024
+₹234.62
 15 Dec 2024
 ₹249.48
-01 Jan 2025
-₹241.43
+02 Jan 2025
+₹239.16
 20 Jan 2025
 ₹229.33
-05 Feb 2025
-₹234.96
+06 Feb 2025
+₹235.56
 24 Feb 2025
 ₹216.44
-16 Mar 2025
-₹201.73
+17 Mar 2025
+₹204.49
 02 Apr 2025
 ₹201.28
-23 Apr 2025
-₹206.82
+24 Apr 2025
+₹205.77
 13 May 2025
 ₹217.84
-29 May 2025
-₹219.02
+01 Jun 2025
+₹218.04
 17 Jun 2025
 ₹225.85
-03 Jul 2025
-₹230.56
+06 Jul 2025
+₹229.27
 22 Jul 2025
 ₹224.52
-07 Aug 2025
-₹211.72
+10 Aug 2025
+₹212.41
 28 Aug 2025
 ₹216.84
-15 Sep 2025
-₹223.31
+16 Sep 2025
+₹224.71
 05 Oct 2025
 ₹217.02
-23 Oct 2025
-₹223.57
+26 Oct 2025
+₹226.26
 12 Nov 2025
 ₹226.93
-30 Nov 2025
-₹230.30
+01 Dec 2025
+₹231.05
 17 Dec 2025
 ₹234.00
-05 Jan 2026
-₹233.36
+06 Jan 2026
+₹236.14
 26 Jan 2026
 ₹228.98
-11 Feb 2026
-₹210.02
+12 Feb 2026
+₹207.34
 03 Mar 2026
 ₹191.29
-19 Mar 2026
-₹184.49
+22 Mar 2026
+₹181.27
 09 Apr 2026
 ₹192.51
-28 Apr 2026
-₹189.88
+29 Apr 2026
+₹189.97
 18 May 2026
 ₹191.57
-04 Jun 2026
-₹190.50
+07 Jun 2026
+₹189.05
 23 Jun 2026
 ₹186.85
-12 Jul 2026
-₹196.22
+13 Jul 2026
+₹194.82
 29 Jul 2026
 ₹205.28
-16 Aug 2026
-₹206.40
+17 Aug 2026
+₹203.82
 02 Sep 2026
 ₹205.87
-21 Sep 2026
-₹197.81
+22 Sep 2026
+₹197.61
 11 Oct 2026
 ₹193.89
-28 Oct 2026
+29 Oct 2026
 ₹205.84
 17 Nov 2026
 ₹206.43
-06 Dec 2026
-₹216.09
+07 Dec 2026
+₹216.47
 23 Dec 2026
 ₹206.31
 View chart data as table
@@ -700,11 +700,11 @@ The term
 Expense Ratio
 used for ICICI Prudential Technology Direct Plan Growth or any other mutual fund is the annual
         charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Technology Direct Plan Growth is 1.24% as of 27 Dec 2026...
+The Expense Ratio of ICICI Prudential Technology Direct Plan Growth is 1.24% as of 28 Dec 2026...
 What is the AUM of ICICI Prudential Technology Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Technology Direct Plan Growth is ₹13,316.03Cr as of 27 Dec 2026.
+of ICICI Prudential Technology Direct Plan Growth is ₹13,316.03Cr as of 28 Dec 2026.
 How to Redeem ICICI Prudential Technology Direct Plan Growth?
 If you want to sell your ICICI Prudential Technology Direct Plan Growth holdings, go to your holding on the app or
         web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

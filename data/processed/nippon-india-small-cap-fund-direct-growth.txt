@@ -53,124 +53,124 @@ Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
 Date
 NAV
-26 Dec 2023
-₹152.47
+27 Dec 2023
+₹152.38
 14 Jan 2024
 ₹156.94
-01 Feb 2024
-₹159.19
+04 Feb 2024
+₹158.91
 20 Feb 2024
 ₹158.11
-10 Mar 2024
-₹155.88
+11 Mar 2024
+₹153.67
 30 Mar 2024
 ₹156.68
-17 Apr 2024
-₹162.28
+18 Apr 2024
+₹162.52
 07 May 2024
 ₹168.41
-26 May 2024
-₹176.20
+27 May 2024
+₹174.65
 12 Jun 2024
 ₹185.07
-01 Jul 2024
-₹192.19
+02 Jul 2024
+₹194.04
 21 Jul 2024
 ₹192.16
-06 Aug 2024
-₹193.92
+07 Aug 2024
+₹192.43
 26 Aug 2024
 ₹200.77
-11 Sep 2024
-₹201.82
+12 Sep 2024
+₹202.72
 30 Sep 2024
 ₹203.79
-17 Oct 2024
-₹201.66
+20 Oct 2024
+₹199.46
 06 Nov 2024
 ₹198.86
-26 Nov 2024
-₹194.89
+27 Nov 2024
+₹195.11
 15 Dec 2024
 ₹202.95
-01 Jan 2025
-₹197.45
+02 Jan 2025
+₹197.01
 20 Jan 2025
 ₹182.33
-05 Feb 2025
-₹177.45
+06 Feb 2025
+₹176.57
 24 Feb 2025
 ₹161.40
-16 Mar 2025
-₹159.01
+17 Mar 2025
+₹162.77
 02 Apr 2025
 ₹169.78
-23 Apr 2025
-₹177.22
+24 Apr 2025
+₹173.30
 13 May 2025
 ₹179.39
-29 May 2025
-₹185.63
+01 Jun 2025
+₹186.51
 17 Jun 2025
 ₹187.85
-03 Jul 2025
-₹194.35
+06 Jul 2025
+₹193.75
 22 Jul 2025
 ₹195.26
-07 Aug 2025
-₹184.60
+10 Aug 2025
+₹185.63
 28 Aug 2025
 ₹184.38
-15 Sep 2025
-₹192.49
+16 Sep 2025
+₹193.48
 05 Oct 2025
 ₹189.29
-23 Oct 2025
-₹191.34
+26 Oct 2025
+₹192.19
 12 Nov 2025
 ₹190.87
-30 Nov 2025
-₹189.26
+01 Dec 2025
+₹188.66
 17 Dec 2025
 ₹183.58
-05 Jan 2026
-₹187.65
+06 Jan 2026
+₹187.80
 26 Jan 2026
 ₹174.82
-11 Feb 2026
-₹185.15
+12 Feb 2026
+₹183.11
 03 Mar 2026
 ₹176.31
-19 Mar 2026
-₹171.10
+22 Mar 2026
+₹165.30
 09 Apr 2026
 ₹181.12
-28 Apr 2026
-₹193.13
+29 Apr 2026
+₹192.08
 18 May 2026
 ₹193.42
-04 Jun 2026
-₹195.04
+07 Jun 2026
+₹192.54
 23 Jun 2026
 ₹204.05
-12 Jul 2026
-₹205.50
+13 Jul 2026
+₹203.75
 29 Jul 2026
 ₹201.84
-16 Aug 2026
-₹209.95
+17 Aug 2026
+₹210.17
 02 Sep 2026
 ₹209.96
-21 Sep 2026
-₹209.11
+22 Sep 2026
+₹210.38
 11 Oct 2026
 ₹203.48
-28 Oct 2026
-₹196.03
+29 Oct 2026
+₹192.76
 17 Nov 2026
 ₹201.54
-06 Dec 2026
-₹206.66
+07 Dec 2026
+₹207.49
 23 Dec 2026
 ₹204.82
 View chart data as table
@@ -1505,11 +1505,11 @@ The term
 Expense Ratio
 used for Nippon India Small Cap Fund Direct Growth or any other mutual fund is the annual
         charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of Nippon India Small Cap Fund Direct Growth is 0.68% as of 27 Dec 2026...
+The Expense Ratio of Nippon India Small Cap Fund Direct Growth is 0.68% as of 28 Dec 2026...
 What is the AUM of Nippon India Small Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of Nippon India Small Cap Fund Direct Growth is ₹82,507.19Cr as of 27 Dec 2026.
+of Nippon India Small Cap Fund Direct Growth is ₹82,507.19Cr as of 28 Dec 2026.
 How to Redeem Nippon India Small Cap Fund Direct Growth?
 If you want to sell your Nippon India Small Cap Fund Direct Growth holdings, go to your holding on the app or
         web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
