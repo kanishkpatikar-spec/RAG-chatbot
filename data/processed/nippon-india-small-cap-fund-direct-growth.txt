@@ -23,7 +23,7 @@ Nippon India Small Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portf
 8
 9
 .
-6
+3
 0
 1
 2
@@ -34,7 +34,7 @@ Nippon India Small Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portf
 7
 8
 9
-1
+3
 0
 1
 2
@@ -47,132 +47,132 @@ Nippon India Small Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portf
 9
 %
 3Y annualised
--0.52%
+-0.06%
 1D
 Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
 Date
 NAV
-27 Dec 2023
-₹152.38
-14 Jan 2024
-₹156.94
-04 Feb 2024
-₹158.91
-20 Feb 2024
-₹158.11
-11 Mar 2024
-₹153.67
-30 Mar 2024
-₹156.68
-18 Apr 2024
-₹162.52
-07 May 2024
-₹168.41
-27 May 2024
-₹174.65
-12 Jun 2024
-₹185.07
-02 Jul 2024
-₹194.04
-21 Jul 2024
-₹192.16
-07 Aug 2024
-₹192.43
-26 Aug 2024
-₹200.77
-12 Sep 2024
-₹202.72
-30 Sep 2024
-₹203.79
-20 Oct 2024
-₹199.46
-06 Nov 2024
-₹198.86
-27 Nov 2024
-₹195.11
-15 Dec 2024
-₹202.95
-02 Jan 2025
-₹197.01
-20 Jan 2025
-₹182.33
-06 Feb 2025
-₹176.57
-24 Feb 2025
-₹161.40
-17 Mar 2025
-₹162.77
-02 Apr 2025
-₹169.78
-24 Apr 2025
-₹173.30
-13 May 2025
-₹179.39
-01 Jun 2025
-₹186.51
-17 Jun 2025
-₹187.85
-06 Jul 2025
-₹193.75
-22 Jul 2025
-₹195.26
-10 Aug 2025
-₹185.63
-28 Aug 2025
-₹184.38
-16 Sep 2025
-₹193.48
-05 Oct 2025
-₹189.29
-26 Oct 2025
-₹192.19
-12 Nov 2025
-₹190.87
-01 Dec 2025
-₹188.66
-17 Dec 2025
-₹183.58
-06 Jan 2026
-₹187.80
-26 Jan 2026
-₹174.82
-12 Feb 2026
-₹183.11
-03 Mar 2026
-₹176.31
-22 Mar 2026
-₹165.30
-09 Apr 2026
-₹181.12
-29 Apr 2026
-₹192.08
-18 May 2026
-₹193.42
-07 Jun 2026
-₹192.54
-23 Jun 2026
-₹204.05
-13 Jul 2026
-₹203.75
-29 Jul 2026
-₹201.84
-17 Aug 2026
-₹210.17
-02 Sep 2026
-₹209.96
-22 Sep 2026
-₹210.38
-11 Oct 2026
-₹203.48
-29 Oct 2026
-₹192.76
-17 Nov 2026
-₹201.54
-07 Dec 2026
-₹207.49
-23 Dec 2026
-₹204.82
+28 Dec 2023
+₹153.36
+15 Jan 2024
+₹156.18
+05 Feb 2024
+₹160.58
+21 Feb 2024
+₹158.92
+12 Mar 2024
+₹147.32
+31 Mar 2024
+₹160.02
+21 Apr 2024
+₹165.05
+08 May 2024
+₹164.77
+28 May 2024
+₹174.45
+13 Jun 2024
+₹186.69
+03 Jul 2024
+₹195.22
+22 Jul 2024
+₹191.83
+08 Aug 2024
+₹193.67
+27 Aug 2024
+₹199.92
+15 Sep 2024
+₹203.01
+02 Oct 2024
+₹200.07
+21 Oct 2024
+₹193.33
+07 Nov 2024
+₹196.12
+28 Nov 2024
+₹196.33
+16 Dec 2024
+₹201.51
+05 Jan 2025
+₹191.56
+21 Jan 2025
+₹179.91
+09 Feb 2025
+₹173.22
+26 Feb 2025
+₹159.19
+18 Mar 2025
+₹165.31
+03 Apr 2025
+₹165.37
+27 Apr 2025
+₹174.41
+14 May 2025
+₹181.09
+02 Jun 2025
+₹186.08
+18 Jun 2025
+₹185.21
+07 Jul 2025
+₹193.50
+23 Jul 2025
+₹194.44
+11 Aug 2025
+₹185.56
+31 Aug 2025
+₹187.18
+17 Sep 2025
+₹193.38
+06 Oct 2025
+₹189.07
+27 Oct 2025
+₹192.17
+13 Nov 2025
+₹191.01
+02 Dec 2025
+₹187.28
+18 Dec 2025
+₹185.29
+07 Jan 2026
+₹184.54
+27 Jan 2026
+₹177.34
+15 Feb 2026
+₹183.16
+04 Mar 2026
+₹178.08
+23 Mar 2026
+₹168.84
+12 Apr 2026
+₹181.15
+03 May 2026
+₹194.29
+19 May 2026
+₹193.65
+08 Jun 2026
+₹194.54
+24 Jun 2026
+₹202.82
+14 Jul 2026
+₹204.68
+30 Jul 2026
+₹203.16
+18 Aug 2026
+₹209.07
+03 Sep 2026
+₹210.48
+23 Sep 2026
+₹207.71
+12 Oct 2026
+₹203.95
+01 Nov 2026
+₹195.50
+18 Nov 2026
+₹203.37
+08 Dec 2026
+₹207.50
+27 Dec 2026
+₹204.70
 View chart data as table
 1M
 6M
@@ -180,8 +180,8 @@ View chart data as table
 3Y
 5Y
 All
-NAV: 24 Dec '26
-₹204.82
+NAV: 28 Dec '26
+₹204.70
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -196,20 +196,20 @@ Monthly investment
 ₹100
 1 year
 ₹1,200
-₹1,265
-+5.42%
+₹1,263
++5.25%
 3 years
 ₹3,600
-₹3,984
-+10.67%
+₹3,978
++10.50%
 5 years
 ₹6,000
-₹8,637
-+43.95%
+₹8,619
++43.65%
 10 years
 ₹12,000
-₹35,828
-+198.57%
+₹35,732
++197.77%
 Holdings (261)
 HDFC Bank Ltd
 Financial
@@ -1270,15 +1270,15 @@ The total return of a mutual fund over a given period.
 Returns and rankings
 Annualised returns
 Absolute returns
-+10.6%
-+17.5%
++10.3%
++16.9%
 +21.3%
-+23.3%
++23.2%
 +11.8%
 +15.8%
 +18.8%
 +19.9%
-19
+18
 7
 1
 --
@@ -1310,24 +1310,24 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 Check past data
 Compare similar funds
 Select Invesco India Small Cap Fund Direct Growth to compare
-+26.92%
-+20.76%
++27.38%
++20.62%
 19,297.84
 Select ITI Small Cap Fund Direct Growth to compare
-+24.82%
-+18.87%
++24.54%
++18.51%
 3,936.31
 Select Bandhan Small Cap Fund Direct Growth to compare
-+9.45%
-+17.36%
++9.48%
++17.00%
 38,707.51
 Select Quant Small Cap Fund Direct Plan Growth to compare
-+11.98%
-+11.31%
++11.76%
++10.59%
 35,265.52
 Select Nippon India Small Cap Fund Direct Growth to compare
-+9.65%
-+10.61%
++9.69%
++10.33%
 82,507.19
 Compare
 Fund management
@@ -1440,7 +1440,7 @@ Nippon India Active Momentum Fund Direct Growth
 Nippon India MNC Fund Direct Growth
 About Nippon India Small Cap Fund Direct Growth
 Nippon India Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Nippon India Mutual Fund. This scheme was made available to investors on 29 Jun 1995. Samir Rachh is the Current Fund Manager of Nippon India Small Cap Fund Direct Growth fund. The fund currently has an Asset Under
-Nippon India Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Nippon India Mutual Fund. This scheme was made available to investors on 29 Jun 1995. Samir Rachh is the Current Fund Manager of Nippon India Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹8,06,805 Cr and the Latest NAV as of 24 Dec 2026 is ₹204.82.
+Nippon India Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Nippon India Mutual Fund. This scheme was made available to investors on 29 Jun 1995. Samir Rachh is the Current Fund Manager of Nippon India Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹8,06,805 Cr and the Latest NAV as of 28 Dec 2026 is ₹204.70.
 The Nippon India Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100.  Exit load of 1% if redeemed within 1 year.
 ...Read more
 Investment Objective
@@ -1499,17 +1499,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in Nippon India Small Cap Fund Direct Growth as SIP or lumpsum as per your
         investment objective and risk tolerance
 What kind of returns does Nippon India Small Cap Fund Direct Growth provide?
-The Nippon India Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 23.25% since its inception.
+The Nippon India Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 23.22% since its inception.
 How much expense ratio is charged by Nippon India Small Cap Fund Direct Growth?
 The term
 Expense Ratio
 used for Nippon India Small Cap Fund Direct Growth or any other mutual fund is the annual
         charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of Nippon India Small Cap Fund Direct Growth is 0.68% as of 28 Dec 2026...
+The Expense Ratio of Nippon India Small Cap Fund Direct Growth is 0.68% as of 29 Dec 2026...
 What is the AUM of Nippon India Small Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of Nippon India Small Cap Fund Direct Growth is ₹82,507.19Cr as of 28 Dec 2026.
+of Nippon India Small Cap Fund Direct Growth is ₹82,507.19Cr as of 29 Dec 2026.
 How to Redeem Nippon India Small Cap Fund Direct Growth?
 If you want to sell your Nippon India Small Cap Fund Direct Growth holdings, go to your holding on the app or
         web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -1522,7 +1522,7 @@ Lumpsum
 investment of Nippon India Small Cap Fund Direct Growth based on
         your investment objective and risk tolerance.
 What is the NAV of Nippon India Small Cap Fund Direct Growth?
-The NAV of Nippon India Small Cap Fund Direct Growth is ₹204.82 as of 24 Dec 2026.
+The NAV of Nippon India Small Cap Fund Direct Growth is ₹204.70 as of 28 Dec 2026.
 What is the PE and PB ratio of Nippon India Small Cap Fund Direct Growth?
 The
 PE ratio
